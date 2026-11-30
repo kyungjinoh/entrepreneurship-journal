@@ -122,11 +122,13 @@ I also posted on my own accounts. This is one of them:
 
 ## Successes
 
-I kept marketing through social and school networks. As of July 25th, combining Google Analytics tags I had to rotate twice, SchoolClicker reached over 40,000 users and about 120K visits. Guerrilla marketing and social posts spread it to 200+ schools, with about 4M views across posts.
+I kept marketing through social and school networks. As of July 25th, SchoolClicker reached over 40,000 users and about 120K visits. Guerrilla marketing and social posts spread it to 200+ schools, with about 4M views across posts.
 
 ![](/images/image37.png)
 
-![](/images/image68.png)
+![](/images/schoolclicker-ga-2.png)
+
+Google Analytics tags I had to rotate twice
 
 ![](/images/image108.png)
 
