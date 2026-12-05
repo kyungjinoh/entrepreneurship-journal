@@ -8,8 +8,8 @@ featured: false
 additional: false
 order: 3
 yearLabel: "2026-Present"
-image: "/images/image20.png"
-imageAlt: "Ironman helmet 3D model"
+image: "/images/ironman-update.jpg"
+imageAlt: "Painted Ironman helmet in progress"
 coverType: "image"
 tags: ["Ironman","Helmet"]
 ---
