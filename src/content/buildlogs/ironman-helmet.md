@@ -120,3 +120,9 @@ Then, I started spraying filler spray and metallic spray to give color to the he
 ![](/images/image16.gif)
 
 ⚠️ This project isn't fully completed. I will update the progress in a meantime ⚠️
+
+## Update
+
+![](/images/ironman-update.jpg)
+
+I'm currently a bit busy, so I'll upload the detailed process after the spraying later on.
